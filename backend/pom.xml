@@ -31,6 +31,8 @@
         <url/>
     </scm>
     <properties>
+        <sonar.host.url>http://localhost:9000</sonar.host.url>
+        <sonar.projectKey>studentmang</sonar.projectKey>
         <java.version>17</java.version>
     </properties>
     <dependencies>
